@@ -4,7 +4,7 @@ Universal target system bridge for AS Framework with support for ox_target and q
 
 ## Features
 
-- 🎯 **Auto-Detection** - Automatically detects and uses ox_target or qb-target
+- 🎯 **Auto-Detection** - Automatically detects and uses ox_target or qb-target for bridge
 - 🔄 **Universal API** - Single API works with both target systems
 - 📦 **Entity Targeting** - Target entities, models, players, and zones
 - 🗺️ **Zone Support** - Box zones and circle zones
@@ -15,18 +15,17 @@ Universal target system bridge for AS Framework with support for ox_target and q
 Required:
 - [as-core](../as-core) - AS Framework Core
 
-Optional (at least one required):
-- [ox_target](https://github.com/overextended/ox_target) (Recommended)
+Optional: Uses bridge for one.
+- [ox_target](https://github.com/overextended/ox_target)
 - [qb-target](https://github.com/qbcore-framework/qb-target)
 
 ## Installation
 
-1. Ensure you have `as-core` and either `ox_target` or `qb-target` installed
+1. Ensure you have `as-core`
 2. Place `as-target` in your resources folder
 3. Add to your `server.cfg`:
    ```
    ensure as-core
-   ensure ox_target  # or qb-target
    ensure as-target
    ```
 4. Configure options in `config.lua`
@@ -275,7 +274,7 @@ exports['as-target']:AddBoxZone('shop_24_7', vector3(24.5, -1346.5, 29.5), vecto
 
 ## Compatibility
 
-- ✅ ox_target (Recommended)
+- ✅ ox_target
 - ✅ qb-target
 - Auto-detects and adapts to available system
 
